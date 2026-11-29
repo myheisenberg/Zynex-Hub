@@ -207,8 +207,8 @@ local Games = {
     [10773277140]     = chessDuels, -- GameId / UniverseId
 
     -- Unstable SMP
-    [76870565041704]  = unstableSMP, -- Active PlaceId
-    [10772281976]     = unstableSMP, -- GameId / UniverseId
+    [113284083387633] = unstableSMP, -- Active PlaceId
+    [10777723704]     = unstableSMP, -- GameId / UniverseId
 
     -- Voxel Wars
     [78884249003161]  = voxelWars, -- Active PlaceId
@@ -287,7 +287,7 @@ if not matchedGame then
         matchedGame = ragdollPlayground
     elseif currentGameId == 10773277140 or currentPlaceId == 89083628291452 then
         matchedGame = chessDuels
-    elseif currentGameId == 10772281976 or currentPlaceId == 76870565041704 then
+    elseif currentGameId == 10777723704 or currentPlaceId == 113284083387633 then
         matchedGame = unstableSMP
     elseif currentGameId == 10773416193 or currentPlaceId == 78884249003161 then
         matchedGame = voxelWars
