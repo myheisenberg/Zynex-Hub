@@ -156,6 +156,12 @@ local blockTower = {
     keyless = false
 }
 
+local hideAndBlock = {
+    name = "Hide & Block",
+    url = "https://api.jnkie.com/api/v1/luascripts/public/c87b4e018c2cf464286139e5dfbcc35d1e44ea6a70aaadb9977d954d969943a5/download",
+    keyless = true
+}
+
 local Games = {
     -- Cheat During Test
     [98894876188248]  = cheatDuringTest, -- Lobby / Main Menu
@@ -258,6 +264,10 @@ local Games = {
     -- Block Tower
     [138940214958285] = blockTower, -- Main Place
     [10773749924]     = blockTower, -- GameId / UniverseId
+
+    -- Hide & Block
+    [79899177267858]  = hideAndBlock, -- Main Place
+    [10772740216]     = hideAndBlock, -- GameId / UniverseId
 }
 
 -- Game Detection
@@ -309,6 +319,8 @@ if not matchedGame then
         matchedGame = murderersVsSheriffs
     elseif currentGameId == 10773749924 or currentPlaceId == 138940214958285 then
         matchedGame = blockTower
+    elseif currentGameId == 10772740216 or currentPlaceId == 79899177267858 then
+        matchedGame = hideAndBlock
     end
 end
 
