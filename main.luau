@@ -162,6 +162,12 @@ local hideAndBlock = {
     keyless = true
 }
 
+local halfPunch = {
+    name = "Half Punch",
+    url = "https://api.jnkie.com/api/v1/luascripts/public/96cc5eabc26feaabedc36e6696fb331cbb2ce88b75074607595d3a777a0219c9/download",
+    keyless = false
+}
+
 local Games = {
     -- Cheat During Test
     [98894876188248]  = cheatDuringTest, -- Lobby / Main Menu
@@ -268,6 +274,10 @@ local Games = {
     -- Hide & Block
     [79899177267858]  = hideAndBlock, -- Main Place
     [10772740216]     = hideAndBlock, -- GameId / UniverseId
+
+    -- Half Punch
+    [73547227876007]  = halfPunch, -- Main Place
+    [10773149360]     = halfPunch, -- GameId / UniverseId
 }
 
 -- Game Detection
@@ -321,6 +331,8 @@ if not matchedGame then
         matchedGame = blockTower
     elseif currentGameId == 10772740216 or currentPlaceId == 79899177267858 then
         matchedGame = hideAndBlock
+    elseif currentGameId == 10773149360 or currentPlaceId == 73547227876007 then
+        matchedGame = halfPunch
     end
 end
 
